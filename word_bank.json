@@ -1,0 +1,152 @@
+[
+  {
+    "word": "FAROLILLO",
+    "hint": "Así se llama el elfo",
+    "img": "assets/farolillo.png",
+    "book_lines": [
+      "El Elfo que Esperó",
+      "a los Reyes Magos"
+    ],
+    "subtitle": "11 misiones del 26 al 5 de enero",
+    "badge": "RETO DE REYES · {day}",
+    "keyword": "ELFO",
+    "dm_message": "¡Hola! 👑 Aquí tienes *El Elfo que Esperó a los Reyes Magos*: 11 misiones del 26 de diciembre al 5 de enero, para peques de 6 a 10 años 👇",
+    "product_url": "https://www.amazon.es/dp/B0HKGV7DKV",
+    "active": true
+  },
+  {
+    "word": "CORONA",
+    "hint": "La llevan los Reyes Magos",
+    "img": "assets/farolillo.png",
+    "book_lines": [
+      "El Elfo que Esperó",
+      "a los Reyes Magos"
+    ],
+    "subtitle": "11 misiones del 26 al 5 de enero",
+    "badge": "RETO DE REYES · {day}",
+    "keyword": "ELFO",
+    "dm_message": "¡Hola! 👑 Aquí tienes *El Elfo que Esperó a los Reyes Magos*: 11 misiones del 26 de diciembre al 5 de enero, para peques de 6 a 10 años 👇",
+    "product_url": "https://www.amazon.es/dp/B0HKGV7DKV",
+    "active": true
+  },
+  {
+    "word": "TRINEO",
+    "hint": "Lo usa Papá Noel",
+    "img": null,
+    "book_lines": [
+      "Misiones de",
+      "Navidad"
+    ],
+    "subtitle": "Retos para peques de 4 a 8 años",
+    "badge": "RETO DE NAVIDAD · {day}",
+    "keyword": "MISION",
+    "dm_message": "¡Hola! 🎄 Aquí tienes el libro de *Misiones de Navidad*: laberintos, sombras y retos para peques de 4 a 8 años 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "CASCABEL",
+    "hint": "Suena en el trineo",
+    "img": null,
+    "book_lines": [
+      "Misiones de",
+      "Navidad"
+    ],
+    "subtitle": "Retos para peques de 4 a 8 años",
+    "badge": "RETO DE NAVIDAD · {day}",
+    "keyword": "MISION",
+    "dm_message": "¡Hola! 🎄 Aquí tienes el libro de *Misiones de Navidad*: laberintos, sombras y retos para peques de 4 a 8 años 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "BRUJULA",
+    "hint": "Marca el norte",
+    "img": null,
+    "book_lines": [
+      "El Archivo Secreto",
+      "de Nochebuena"
+    ],
+    "subtitle": "Enigmas para niños de 9 a 12 años",
+    "badge": "MISTERIO · {day}",
+    "keyword": "ARCHIVO",
+    "dm_message": "¡Hola! 🔎 Aquí tienes *El Archivo Secreto de Nochebuena*: enigmas para resolver en familia (9-12 años) 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "LINTERNA",
+    "hint": "Para ver en la oscuridad",
+    "img": null,
+    "book_lines": [
+      "El Archivo Secreto",
+      "de Nochebuena"
+    ],
+    "subtitle": "Enigmas para niños de 9 a 12 años",
+    "badge": "MISTERIO · {day}",
+    "keyword": "ARCHIVO",
+    "dm_message": "¡Hola! 🔎 Aquí tienes *El Archivo Secreto de Nochebuena*: enigmas para resolver en familia (9-12 años) 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "SECRETO",
+    "hint": "Nadie lo cuenta",
+    "img": null,
+    "book_lines": [
+      "Cabo Calado",
+      "La cuota"
+    ],
+    "subtitle": "Novela juvenil de misterio (12+)",
+    "badge": "MISTERIO JUVENIL · {day}",
+    "keyword": "CABO",
+    "dm_message": "¡Hola! 📖 Aquí tienes *Cabo Calado: La cuota* — un misterio juvenil que engancha (12+) 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "RECUERDO",
+    "hint": "Algo que no se olvida",
+    "img": null,
+    "book_lines": [
+      "Antes, Ahora",
+      "y Nosotros"
+    ],
+    "subtitle": "50 actividades con los abuelos",
+    "badge": "EN FAMILIA · {day}",
+    "keyword": "ABUELOS",
+    "dm_message": "¡Hola! 👵 Aquí tienes *Antes, Ahora y Nosotros*: 50 actividades para hacer con los abuelos 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "RESPIRA",
+    "hint": "Hazlo antes de dormir",
+    "img": null,
+    "book_lines": [
+      "Colorea y",
+      "respira"
+    ],
+    "subtitle": "Emociones con capibaras (3-7 años)",
+    "badge": "CALMA · {day}",
+    "keyword": "CALMA",
+    "dm_message": "¡Hola! 🌙 Aquí tienes tus láminas de capibaras para colorear y relajaros antes de dormir 👇",
+    "product_url": null,
+    "active": false
+  },
+  {
+    "word": "CAPIBARA",
+    "hint": "El animal más tranquilo",
+    "img": null,
+    "book_lines": [
+      "Colorea y",
+      "respira"
+    ],
+    "subtitle": "Emociones con capibaras (3-7 años)",
+    "badge": "CALMA · {day}",
+    "keyword": "CALMA",
+    "dm_message": "¡Hola! 🌙 Aquí tienes tus láminas de capibaras para colorear y relajaros antes de dormir 👇",
+    "product_url": null,
+    "active": false
+  }
+]

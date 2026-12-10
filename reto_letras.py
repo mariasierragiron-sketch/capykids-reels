@@ -67,7 +67,9 @@ def layout(n):
     total = n * size + (n - 1) * gap; x0 = (W - total) / 2
     return size, [x0 + i * (size + gap) for i in range(n)]
 
-def render(word, scr, day, hint, out, img=None):
+def render(word, scr, day, hint, out, img=None, hook='¿Tu peque lo resuelve en 5 segundos?',
+           badge='RETO · {day}', book_lines=('El Elfo que Esperó', 'a los Reyes Magos'),
+           subtitle='11 misiones del 26 al 5 de enero', keyword='ELFO', follow='Sígueme: un reto nuevo cada mañana'):
     word, scr = word.upper(), scr.upper()
     n = len(word); size, xs = layout(n); Y = 860
     # mapa: posición desordenada i -> posición final j
@@ -89,14 +91,14 @@ def render(word, scr, day, hint, out, img=None):
     for k in range(N):
         t = k / FPS; fr = BG.copy().convert('RGBA'); d = ImageDraw.Draw(fr)
         # cabecera fija
-        badge = f'RETO DE REYES · DÍA {day} · 6-10 AÑOS'
-        bw = d.textlength(badge, font=fsm) + 60
+        badge_t = badge.format(day=day)
+        bw = d.textlength(badge_t, font=fsm) + 60
         d.rounded_rectangle(((W - bw) / 2, 150, (W + bw) / 2, 222), 36, fill=RED)
-        ctext(d, 160, badge, fsm, CREAM, False)
+        ctext(d, 160, badge_t, fsm, CREAM, False)
         if t < T_HOOK:
             s = ease_out_back(t / .5)
             L = Image.new('RGBA', (W, 600), (0, 0, 0, 0)); ld = ImageDraw.Draw(L)
-            lines = wrap(ld, '¿Tu peque lo resuelve en 5 segundos?', fh, 900)
+            lines = wrap(ld, hook, fh, 900)
             for i, ln in enumerate(lines): ctext(ld, 60 + i * 120, ln, fh, CREAM)
             if s > 0.01:
                 L2 = L.resize((int(W * s), int(600 * s)), Image.BILINEAR)
@@ -151,13 +153,13 @@ def render(word, scr, day, hint, out, img=None):
                     L.alpha_composite(big, ((W - big.width) // 2, 90))
                     yb = 110 + big.height
                 else: yb = 120
-                ctext(ld, yb, 'El Elfo que Esperó', F(FB, 72), CREAM)
-                ctext(ld, yb + 88, 'a los Reyes Magos', F(FB, 72), CREAM)
-                ctext(ld, yb + 190, '11 misiones del 26 al 5 de enero', F(FM, 42), GOLD, False)
+                ctext(ld, yb, book_lines[0], F(FB, 72), CREAM)
+                ctext(ld, yb + 88, book_lines[1], F(FB, 72), CREAM)
+                ctext(ld, yb + 190, subtitle, F(FM, 42), GOLD, False)
                 ld.rounded_rectangle((140, yb + 280, 940, yb + 400), 60, fill=GOLD)
-                ctext(ld, yb + 300, 'Comenta ELFO', F(FB, 66), (70, 30, 20), False)
+                ctext(ld, yb + 300, f'Comenta {keyword}', F(FB, 66), (70, 30, 20), False)
                 ctext(ld, yb + 430, 'y te mando el enlace por privado', F(FM, 40), CREAM, False)
-                ctext(ld, yb + 500, 'Sígueme: un reto nuevo cada mañana', F(FM, 38), GOLD, False)
+                ctext(ld, yb + 500, follow, F(FM, 38), GOLD, False)
                 if s > .01:
                     L2 = L.resize((int(W * s), int(1500 * s)))
                     fr.alpha_composite(L2, (int((W - L2.width) / 2), int(980 - L2.height / 2)))
