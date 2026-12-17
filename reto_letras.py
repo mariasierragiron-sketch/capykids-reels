@@ -158,7 +158,7 @@ def render(word, scr, day, hint, out, img=None, hook='¿Tu peque lo resuelve en 
                 ctext(ld, yb + 190, subtitle, F(FM, 42), GOLD, False)
                 ld.rounded_rectangle((140, yb + 280, 940, yb + 400), 60, fill=GOLD)
                 ctext(ld, yb + 300, f'Comenta {keyword}', F(FB, 66), (70, 30, 20), False)
-                ctext(ld, yb + 430, 'y te mando el enlace por privado', F(FM, 40), CREAM, False)
+                ctext(ld, yb + 430, 'y te dejo el enlace aquí mismo 👇', F(FM, 40), CREAM, False)
                 ctext(ld, yb + 500, follow, F(FM, 38), GOLD, False)
                 if s > .01:
                     L2 = L.resize((int(W * s), int(1500 * s)))

@@ -1,0 +1,58 @@
+[
+  {
+    "media_id": "18118210478580195",
+    "timestamp": "2026-12-16T20:34:55+0000",
+    "keyword": "ABUELOS",
+    "product_url": "https://www.amazon.es/dp/B0HKDH988R",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "17969840625253013",
+    "timestamp": "2026-12-15T20:34:36+0000",
+    "keyword": "CABO",
+    "product_url": "https://www.amazon.es/dp/B0HR73X6XR",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "18211760170335293",
+    "timestamp": "2026-12-14T20:34:51+0000",
+    "keyword": "ARCHIVO",
+    "product_url": "https://www.amazon.es/dp/B0HN46VD7Y",
+    "replied_comment_ids": ["17903358777397717"]
+  },
+  {
+    "media_id": "17979640593013270",
+    "timestamp": "2026-12-13T20:34:22+0000",
+    "keyword": "MISION",
+    "product_url": "https://www.amazon.es/dp/B0HJMTZS3T",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "18005052633032279",
+    "timestamp": "2026-12-12T20:34:18+0000",
+    "keyword": "MISION",
+    "product_url": "https://www.amazon.es/dp/B0HJMTZS3T",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "18183149218436984",
+    "timestamp": "2026-12-12T09:51:39+0000",
+    "keyword": "ELFO",
+    "product_url": "https://www.amazon.es/dp/B0HKGV7DKV",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "17927617053223155",
+    "timestamp": "2026-12-10T20:38:09+0000",
+    "keyword": "ELFO",
+    "product_url": "https://www.amazon.es/dp/B0HKGV7DKV",
+    "replied_comment_ids": []
+  },
+  {
+    "media_id": "18126586447936056",
+    "timestamp": "2026-11-29T10:00:08+0000",
+    "keyword": "CALMA",
+    "product_url": "https://www.amazon.es/dp/B0GJDVJFMS",
+    "replied_comment_ids": []
+  }
+]
